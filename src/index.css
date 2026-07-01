@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Sora", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-dark: #0E4D3C;
+  --color-brand-success: #1B7A5C;
+  --color-brand-mint: #ECF5EF;
+  --color-brand-amber: #D9822B;
+  --color-brand-light: #F7F8F5;
+  --color-brand-white: #FFFFFF;
+}
+
+@variant dark (.dark &);
+
+body {
+  background-color: var(--color-brand-light);
+  color: #1F2937;
+  font-family: var(--font-sans);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Dark Mode Overrides for Perfect Cinematic Visuals */
+.dark body {
+  background-color: #0A0F0D;
+  color: #F3F4F6;
+}
+
+.dark {
+  .bg-white {
+    background-color: #121A17 !important;
+  }
+  
+  .bg-\[\#F7F8F5\] {
+    background-color: #0A0F0D !important;
+  }
+  
+  .bg-gray-55, .bg-gray-50 {
+    background-color: #1A2521 !important;
+  }
+  
+  .bg-gray-100 {
+    background-color: #1C2824 !important;
+  }
+
+  .bg-\[\#ECF5EF\] {
+    background-color: #142d24 !important;
+    color: #52cfa4 !important;
+  }
+  
+  .border-gray-150, .border-gray-200, .border-gray-100 {
+    border-color: #23352F !important;
+  }
+  
+  .text-gray-800, .text-gray-850 {
+    color: #F3F4F6 !important;
+  }
+  
+  .text-gray-700, .text-gray-755 {
+    color: #E2E8F0 !important;
+  }
+  
+  .text-gray-600 {
+    color: #CBD5E1 !important;
+  }
+  
+  .text-gray-500 {
+    color: #94A3B8 !important;
+  }
+
+  .text-gray-400 {
+    color: #64748B !important;
+  }
+
+  .text-\[\#0E4D3C\] {
+    color: #52cfa4 !important;
+  }
+
+  .hover\:bg-gray-50:hover {
+    background-color: #1A2521 !important;
+  }
+
+  .bg-amber-50 {
+    background-color: rgba(217, 130, 43, 0.1) !important;
+  }
+
+  input, select, textarea {
+    background-color: #16201D !important;
+    color: #FFFFFF !important;
+    border-color: #2A3F38 !important;
+  }
+
+  input::placeholder, textarea::placeholder {
+    color: #64748B !important;
+  }
+
+  /* Specific component fine tuning for modals/cards */
+  .shadow-sm, .shadow-xs, .shadow-md {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4) !important;
+  }
+}

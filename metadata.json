@@ -1,0 +1,6 @@
+{
+  "name": "BukuKas",
+  "description": "Business Guardian & sistem intelijen bisnis untuk UMKM kuliner dalam mendeteksi kebocoran dan mengoptimalkan keuntungan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
